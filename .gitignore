@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+pyvenv.cfg
+
+# Logs, outputs and model weights (weights are downloaded automatically)
+*.log
+output*.mp4
+metrics*.json
+*.pt
