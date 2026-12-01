@@ -81,7 +81,6 @@ requirements.txt       Python dependencies
 
 ## Screenshots
 
-<img width="745" height="418" alt="image" src="https://github.com/user-attachments/assets/fa53e50f-8d0a-402b-9194-feb653e25631" />
 <img width="748" height="296" alt="image" src="https://github.com/user-attachments/assets/0de1361b-9f34-42ac-8dbd-a807590343f7" />
 <img width="753" height="434" alt="image" src="https://github.com/user-attachments/assets/c8d244d8-62ab-49c4-8c6b-603842075756" />
 
